@@ -1,0 +1,14 @@
+{
+  "clip_id": null,
+  "camera_angle": null,
+  "camera_distance_m": null,
+  "subject_height_px": null,
+  "width_px": null,
+  "height_px": null,
+  "fps": null,
+  "speed_category_or_m_s": null,
+  "speed_measurement_method": null,
+  "occlusion_notes": null,
+  "conversion_command": null,
+  "cpu_and_thread_notes": null
+}
